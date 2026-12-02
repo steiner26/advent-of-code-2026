@@ -22,7 +22,5 @@ const puzzleNumber = await getPuzzleNumber();
 const { part1, part2 } = await import(`./solutions/${puzzleNumber}.ts`);
 const input = await readFile(`${DATA_DIR}/${puzzleNumber}.txt`, { encoding: "utf8" });
 console.log(`running question ${puzzleNumber}`);
-part1(input);
-if (part2) {
-  part2(input);
-}
+console.log(part1(input));
+console.log(part2(input));
